@@ -10,11 +10,57 @@
 
 \maketitle
 
+\begin{exercise}
+La fonction \(x\mapsto \cos(x\sin x)\) est-elle uniformément
+continue sur \([0,+\infty[\) ? Justifier la réponse.
+\end{exercise}
 
+\begin{exercise}
+Soient \(a<b\) et \(f\colon[a,b]\to\mathbb{R}\) une fonction
+continue telle que \(f(a)<f(b)\).
+Montrer qu'il existe \(c\in ]a,b[\) et \(\mu>0\) tels que
+\[
+  \forall x\in[c,b],\qquad f(x)\geq f(c)+\mu(x-c).
+\]
 
+\emph{Indication.} On pourra établir le résultat pour tout \(\mu\)
+vérifiant \(0<\mu<\dfrac{f(b)-f(a)}{b-a}\).
+\end{exercise}
 
+\begin{exercise}
+On note \(H\) le groupe des bijections continues de \(\mathbb{R}\)
+sur \(\mathbb{R}\), muni de la composition.
 
+\begin{enumerate}
+  \item Déterminer les sous-groupes finis de \(H\).
+  \item Montrer que tous les sous-groupes finis non triviaux de \(H\)
+        sont conjugués entre eux dans \(H\).
+\end{enumerate}
+\end{exercise}
 
+\begin{exercise}
+Déterminer les bijections continues \(f\colon\mathbb{R}\to\mathbb{R}\)
+qui vérifient
+\[
+  \forall x\in\mathbb{R},\qquad f^{-1}(x)+f(x)=2x.
+\]
+\end{exercise}
+
+\begin{exercise}
+Pour toute suite réelle \(u=(u_n)_{n\geq 1}\), on pose
+\[
+  M_n(u)=\frac{u_1+\cdots+u_n}{n}\qquad (n\geq 1).
+\]
+Déterminer les fonctions \(f\colon\mathbb{R}\to\mathbb{R}\) telles
+que, pour toute suite réelle \(u\) et tout \(a\in\mathbb{R}\), on ait
+\[
+  M_n(u)\xrightarrow[n\to\infty]{}a
+  \quad\Longrightarrow\quad
+  \frac{f(u_1)+\cdots+f(u_n)}{n}\xrightarrow[n\to\infty]{}f(a).
+\]
+
+On pourra admettre le lemme de Cesàro pour les suites convergentes.
+\end{exercise}
 
 
 \end{document}
