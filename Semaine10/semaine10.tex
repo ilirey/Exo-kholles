@@ -78,4 +78,41 @@ Calculer $\lim\limits_{n\to+\infty}\int_0^Tf(t)g(nt)dt$
 \end{questions}
 \end{exercise}
 
+\begin{exercise}
+\begin{questions}
+\item Existe-t-il une bijection $f$ de $\R$ dans $\U$
+\item Que dire si $f$ est continue ?
+\end{questions}
+\end{exercise}
+
+\begin{exercise}
+Soit $f:\R\to\R$. On dit que $f$ est localement croissante à droite 
+si $\forall x\in\R, \exists\delta\gt0, \forall t\in [x,x+\delta], f(x)\le f(t)$.
+\begin{questions}
+\item Montrer que si $f$ est continue et localement croissante à droite, alors $f$ est croissante.
+\item Que dire si $f$ n'est pas continue ?
+\end{questions}
+\end{exercise}
+
+\begin{exercise}
+\begin{questions}
+\item Donner un exemple de fonction discontinue qui vérifie l'énoncé du TVI.
+\item Montrer que si $f$ vérifie l'énoncé du TVI et est injective, alors $f$ est continue.
+\item Existe-t-il une fonction $f:\R\to\R$ telle que pour tout intervalle $I$ non-trivial, $f(I)=\R$ ?
+\end{questions}
+\end{exercise}
+
+\begin{exercise}
+Soit $f\in C(\R,\R)$ telle qu'il existe $A\gt0$ tel que pour tout $x,y\in\R, \abs{f(x)-f(y)}\ge A\abs{x-y}$. 
+Montrer que $f$ est bijective.
+\end{exercise}
+
+\begin{exercise}
+Soit $f\in C(\R_+,\R)$ telle que $f\underset{+\infty}{\longrightarrow}-\infty$
+et telle que \\
+$\forall\varepsilon\gt0, \forall x\ge0, \inf\set{f(t),t\in[x,x+\varepsilon]}\le f(x)\le \sup\set{f(t),t\in[x,x+\varepsilon]}$.\\
+On pose $T:x\mapsto \inf\set{t\ge0\mid f(t)\lt-x}$.\\
+Montrer que $T$ est bien définie, continue à droite et strictement croissante.
+\end{exercise}
+
 \end{document}
